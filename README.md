@@ -175,6 +175,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Giky API](https://gikyapi.com/docs/)** — task-based REST API for text-to-video and image-to-video. Published text-to-video rates per output second at 480p / 720p / 1080p: Seedance 2.5 $0.2439 / $0.4878 / $1.2195 and Wan 3.0 $0.06 / $0.12 / $0.24 (USD, checked 2026-12-06). The [keyless catalog](https://gikyapi.com/api/catalog) publishes current parameters and rates. Generation requires a Bearer key and prepaid credits.
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
