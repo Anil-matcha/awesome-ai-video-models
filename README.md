@@ -60,6 +60,7 @@ Unlike other lists that just dump links, this one answers the question developer
 - [Gemini-Omni-1.1-Flash-API](https://github.com/Anil-matcha/Gemini-Omni-1.1-Flash-API) — Python SDK and MCP server for Google's newly announced Gemini Omni 1.1 Flash update.
 - [awesome-gemini-4-pro](https://github.com/Anil-matcha/awesome-gemini-4-pro) — frontier Gemini use cases covering multimodal, visual, and agent workflows.
 - [Video-Utilities-API](https://github.com/Anil-matcha/Video-Utilities-API) — compare Muapi video upscaling and video-to-audio post-production endpoints.
+- [AlphaDrama](https://www.getalphadrama.com) — AI short-drama studio: stories or novels into vertical 9:16 episodic dramas with character consistency locked across shots and episodes, or product photos into video ads. Starter $19/month with 9,000 credits; Seedance 2.5 30-second clips $2.50–$3.33.
 
 ## Contents
 
