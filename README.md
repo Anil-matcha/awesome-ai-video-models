@@ -91,6 +91,7 @@ Unlike other lists that just dump links, this one answers the question developer
 | **Luma Ray 3** | Luma | Fast iteration, HDR | Luma API | ~$0.21 (HDR ~2×) | 1080p+HDR / 5–10s | Per-second billing |
 | **Pika 2.2** | Pika | Effects, stylization | Pika API | ~$0.05 | 1080p / ~5s | Cheapest closed model |
 | **Wan 2.6 / 3.0** | Alibaba | Cheapest native 1080p (2.6); next-gen (3.0) | MuAPI | $0.05/sec (2.6) | 1080p | Both API-only (not open-weight, unlike Wan 2.2 below); **Wan 3.0 not live yet** as of Aug 2026 |
+| **HappyWan (Wan 4.0)** | Alibaba | Long 45s single-take + Last-Frame-Only & 70-asset ref | [APIMODELS](https://apimodels.app/models/happywan), Model Studio | $0.05 (480p) · $0.10 (720p) · $0.20 (1080p) | 1080p / 2–45s | Commercial closed-weight Wan 4.0 GA with native synced audio, Last-Frame-Only reveals, 70-asset `@`-binding, and 1080p edit; browser studio at [happywan4.video](https://happywan4.video) |
 
 ## Open-source models (self-host or API)
 
