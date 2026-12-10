@@ -160,6 +160,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 - **[VBench / VBench-2.0](https://github.com/Vchitect/VBench)** — 16-dimension automated quality benchmark
 - **Artificial Analysis Video Arena** — Elo-style human-preference leaderboard across commercial + open models
 - **Video-Bench** — human-aligned evaluation suite
+- **[AI Video Directory](https://aivideodirectory.com/)** — curated directory comparing text-to-video, image-to-video, and AI avatar tools by pricing and workflow
 
 ## How to choose
 
