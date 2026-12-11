@@ -1,6 +1,7 @@
 # Awesome AI Video Models [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > The most complete, up-to-date comparison of AI video generation models — **which model, via which API, at what price, and how fast.**
+> **Seedance 2.6 API:** Seedance 2.6 is available on [MuAPI](https://muapi.ai/seedance-2.6) (45-second takes, up to 70 references; join the waitlist for access). Follow the [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) guide, [seedance-2.6-mcp](https://github.com/Anil-matcha/seedance-2.6-mcp), [seedance-2.6-comfyui](https://github.com/Anil-matcha/seedance-2.6-comfyui) and [n8n-nodes-seedance26](https://github.com/Anil-matcha/n8n-nodes-seedance26). Seedance 2.5 and 2 work today with the same MuAPI key.
 
 Unlike other lists that just dump links, this one answers the question developers actually have: *"I need to generate video — which model do I pick, and where do I call it?"* Every model below is mapped to the APIs that serve it, with indicative pricing, speed, and max resolution/duration.
 
