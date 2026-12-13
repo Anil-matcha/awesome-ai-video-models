@@ -176,6 +176,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Muart API](https://muart.ai/models)** — unified multimodal AI media API gateway & stateless remote MCP server (`https://muart.ai/mcp`) covering Seedance, Veo, Wan, GPT Image, Nano Banana, and audio models with upfront pricing and automatic $0 refunds on failed runs.
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
