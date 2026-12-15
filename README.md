@@ -153,6 +153,7 @@ Post-process generated (or real) footage — upscale, interpolate, denoise.
 | **FlashVSR** | Open source | Fast video super-resolution |
 | **Video2X** | Open source | Free upscaling (waifu2x/Real-ESRGAN) |
 | **REAL Video Enhancer** | Open source | Interpolation + upscaling GUI |
+| **[GrokVideo Enhancer](https://grokvideo.app/topaz-video-ai-alternative)** | Commercial (Web) | Browser cloud upscaling with no local GPU |
 
 ## Benchmarks & leaderboards
 
