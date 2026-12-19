@@ -92,7 +92,8 @@ Unlike other lists that just dump links, this one answers the question developer
 | **Hailuo 2.3 / MiniMax H3** | MiniMax | Character motion; H3 Open ships open-weights | MuAPI | $0.045 (768p) · ~$0.017 (512p) | 1080p / ≤10s | 30–90s generation; H3 Open variant is open-weights, listed separately below |
 | **Luma Ray 3** | Luma | Fast iteration, HDR | Luma API | ~$0.21 (HDR ~2×) | 1080p+HDR / 5–10s | Per-second billing |
 | **Pika 2.2** | Pika | Effects, stylization | Pika API | ~$0.05 | 1080p / ~5s | Cheapest closed model |
-| **Wan 2.6 / 3.0** | Alibaba | Cheapest native 1080p (2.6); next-gen (3.0) | MuAPI | $0.05/sec (2.6) | 1080p | Both API-only (not open-weight, unlike Wan 2.2 below); **Wan 3.0 not live yet** as of Aug 2026 |
+| **Wan 2.6 / 3.0** | Alibaba | Cheapest native 1080p (2.6); next-gen (3.0) | MuAPI, Kerox | $0.05/sec (2.6); $0.0425/s at 480p via Kerox | 1080p | Both API-only (not open-weight, unlike Wan 2.2 below); **Wan 3.0 not live yet** as of Aug 2026. Wan 4 ([HappyWan](https://kerox.ai/models/alibaba/happywan)) is live on [Kerox](https://kerox.ai) at $0.0425/s (480p) / $0.17/s (1080p), 4–45s with native audio |
+| **Muse Video 2** | Meta | Editing & extend-shot work | Kerox | $0.064/s at 720p | 720p | [Kerox](https://kerox.ai) does not bill the input video for edit/extend workflows, unlike per-second vendors that bill it; pay-as-you-go, failed generations refunded |
 
 ## Open-source models (self-host or API)
 
@@ -177,6 +178,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Kerox](https://kerox.ai)** — one API across 25+ official image + video models (Muse Video 2, Wan 4 / HappyWan, and more), one key, one billing; pay-as-you-go with no subscription, failed generations refunded ([MCP endpoint](https://api.kerox.ai/mcp) too)
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
