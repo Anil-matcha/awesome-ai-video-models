@@ -177,6 +177,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[CLōD](https://clod.io)** — OpenAI-style video API (`POST /v1/videos`) and a fal-compatible API for Seedance, Kling, MiniMax, Veo, Vidu and Wan, one key for text, image and video ([examples](https://github.com/lod-io/clod-examples))
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
