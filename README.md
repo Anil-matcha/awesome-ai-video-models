@@ -79,7 +79,7 @@ Unlike other lists that just dump links, this one answers the question developer
 
 | Model | Maker | Best for | APIs | Price / sec | Max res / length | Notes |
 |-------|-------|----------|------|-------------|------------------|-------|
-| **Seedance 2.5** | ByteDance | 🏆 Best overall quality | MuAPI | ~$0.05–0.25 by resolution | 4K / up to 30s, 50 refs | Multimodal references, multi-scene continuity, audio-video in one pass; also ships dedicated **Video Edit** and **Spicy** (uncensored) endpoints |
+| **Seedance 2.5** | ByteDance | 🏆 Best overall quality | MuAPI, [Filmhouse](https://filmhouse.video/developers) | ~$0.05–0.25 by resolution | 4K / up to 30s, 50 refs | Multimodal references, multi-scene continuity, audio-video in one pass; also ships dedicated **Video Edit** and **Spicy** (uncensored) endpoints |
 | **Seedance 2.6** | ByteDance | 4K output, 4-30s clips, native audio | MuAPI | 720p $0.38 · 1080p $0.95 · 4K $1.52 list (standing 5% off on standard/Intl: $0.361 / $0.9025 / $1.444); $0.23 / $0.575 / $0.92 list with a reference video | 4K / 4-30s, up to 10 image + 5 video + 5 audio refs | Six modes: text, image, first/last frame, reference, edit, extend; **[Spicy](https://muapi.ai/seedance-2.6-spicy)** relaxed-moderation tier at list x1.15. [Details](https://muapi.ai/seedance-2.6) |
 | **Veo 3.1** | Google | Realism + native audio | Gemini API, MuAPI | $0.15 Fast · $0.40 Quality (Lite $0.03–0.05) | 1080p/4K / ~8s | Independent editorial consensus "leads the field" on scene consistency/prompt understanding |
 | **Sora 2** | OpenAI | Coherence, long shots | OpenAI API | $0.10 Std · $0.30–0.50 Pro | 720p–1080p / ≤25s | ⚠️ API sunsets **Sept 24, 2026** — don't build against it near/after that date |
@@ -177,6 +177,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Filmhouse API](https://filmhouse.video/developers)** — OpenAI SDK-compatible API & hosted Remote MCP for Seedance 2.5 ($0.065/s 480p, $0.16/s 720p, $0.26/s 1080p), Seedance 2.0, and Nano Banana Pro; $0.50 free on first key, failed runs auto-refund ([seedance-2.5-cli](https://github.com/filmhouse-video/seedance-2.5-cli))
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
