@@ -177,6 +177,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[MartLLM](https://martllm.com)** — one prepaid key and an OpenAI-compatible API across Seedance, Kling, Veo and other video models (Seedance 2.5 from $0.0794/s at 480p, as of December 22, 2026), with a price quote before every job and no charge for a failed request; MCP server at https://martllm.com/docs/mcp for Claude, ChatGPT, Cursor and Codex
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
