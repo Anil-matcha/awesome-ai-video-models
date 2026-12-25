@@ -177,6 +177,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[MartLLM](https://martllm.com/docs/mcp)** — 572 video models (Kling, Veo, Seedance, Wan, Hailuo and more) behind one API key or MCP server, priced per call with a hard maximum cost per call
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
