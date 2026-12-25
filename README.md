@@ -162,6 +162,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 - **[VBench / VBench-2.0](https://github.com/Vchitect/VBench)** — 16-dimension automated quality benchmark
 - **Artificial Analysis Video Arena** — Elo-style human-preference leaderboard across commercial + open models
 - **Video-Bench** — human-aligned evaluation suite
+- **[AIVD AI Video Pricing Benchmark](https://aivd.ai/ai-video-pricing)** — live per-second cost benchmark & open CSV across 37+ AI video models (Seedance 2.6, Veo 3.1, Kling, Wan, Runway, Hailuo)
 
 ## How to choose
 
