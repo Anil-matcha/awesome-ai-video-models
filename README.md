@@ -177,6 +177,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[IdeasGlow](https://ideasglow.ai/en/)** — pay-as-you-go AI video studio and BytePlus ModelArk-compatible API supporting HappyWan (480p–1080p) and Seedance 2.5 Pro / 2.0 / Fast / Mini (up to 4K) with upfront credit estimates ([API Docs](https://ideasglow.ai/en/docs/) | [Pricing](https://ideasglow.ai/en/pricing/))
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
