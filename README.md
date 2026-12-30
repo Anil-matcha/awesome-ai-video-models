@@ -32,6 +32,7 @@ Unlike other lists that just dump links, this one answers the question developer
 
 <sub>Keywords: Seedance 3.0 API, Seedance 3 API, Seedance 3.0 API key, Seedance 3.0 text to video, Seedance 3.0 image to video, Seedance 3.0 Spicy, Seedance 3.0 Spicy API, uncensored Seedance 3.0.</sub>
 
+- [YWave Global Studio](https://studio.imzyw.com/canvas) - Browser Infinite Canvas & 16-tool hosted Streamable HTTP MCP (`https://studio.imzyw.com/api/mcp`) aggregating 40+ flat-rate AI video/image/audio models (Seedance 2.6, MAGI 2.5, Kling 4.5, HappyWan 45s) with one-click CapCut/FCPXML/EDL timeline export. Open-source MIT kit: [ywave-studio-kit](https://github.com/yuanweizhang94-crypto/ywave-studio-kit).
 ## Related Projects
 
 - [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) — Filtering-, access-, and licensing-focused companion catalog for local and hosted video model variants
