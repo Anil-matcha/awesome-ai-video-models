@@ -179,6 +179,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Makernice](https://makernice.com)** — unified pay-as-you-go REST API for 25 video and image models (19 video: Seedance 2.6 / 2.6 Flash / 2.5, Kling 4.0 / 3.0, Wan 3.0, HappyWan, MiniMax H3; 6 image: Seedream 5.5, Qwen3 Image). One key, upfront quote-before-run pricing, open JSON rates. [Docs](https://makernice.com/docs/) · [Pricing](https://makernice.com/pricing/)
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
