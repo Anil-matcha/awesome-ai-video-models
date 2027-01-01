@@ -179,6 +179,7 @@ Don't trust a maker's own demo reel — check independent evals before committin
 Aggregators that expose many of the above behind one API/key:
 
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (Kling, Veo, Seedance, Hailuo, Wan, and more), one key, one billing
+- **[Veselo AI](https://veselo.ai/en/)** — unified pay-as-you-go API across 304 live models from 40 providers (Seedance, Kling, Wan, MiniMax H3 video + image, TTS, music, STT, and LLMs) with OpenAI/Anthropic endpoints, remote OAuth 2.1 MCP server, and [MIT SDKs](https://github.com/KOLAYDER69/veselo-ai)
 
 Native APIs (single-vendor): Google Gemini (Veo), OpenAI (Sora), Runway, Luma, Pika, MiniMax.
 
