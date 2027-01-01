@@ -94,7 +94,7 @@ Unlike other lists that just dump links, this one answers the question developer
 | **Hailuo 2.3 / MiniMax H3** | MiniMax | Character motion; H3 Open ships open-weights | MuAPI | $0.045 (768p) · ~$0.017 (512p) | 1080p / ≤10s | 30–90s generation; H3 Open variant is open-weights, listed separately below |
 | **Luma Ray 3** | Luma | Fast iteration, HDR | Luma API | ~$0.21 (HDR ~2×) | 1080p+HDR / 5–10s | Per-second billing |
 | **Pika 2.2** | Pika | Effects, stylization | Pika API | ~$0.05 | 1080p / ~5s | Cheapest closed model |
-| **Wan 2.6 / 3.0** | Alibaba | Cheapest native 1080p (2.6); next-gen (3.0) | MuAPI | $0.05/sec (2.6) | 1080p | Both API-only (not open-weight, unlike Wan 2.2 below); **Wan 3.0 not live yet** as of Aug 2026 |
+| **Wan 2.6 / 3.0** | Alibaba | Cheapest native 1080p (2.6); next-gen (3.0) | MuAPI | $0.05/sec (2.6) | 1080p | Both API-only (not open-weight, unlike Wan 2.2 below); [Wan 3.0](https://muapi.ai/wan-3.0) is live: `wan3.0-text-to-video`, `wan3.0-image-to-video`, `wan3.0-reference-to-video` |
 
 ## Open-source models (self-host or API)
 
