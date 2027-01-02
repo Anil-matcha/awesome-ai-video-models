@@ -18,6 +18,17 @@ Unlike other lists that just dump links, this one answers the question developer
 </p>
 
 <!-- seedance-3-seo -->
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Wan 2.7 | JavaScript / TypeScript | [`npm install wan-2.7-api`](https://www.npmjs.com/package/wan-2.7-api) |
+| Wan 2.7 | n8n | community node [`n8n-nodes-wan-2.7-api`](https://www.npmjs.com/package/n8n-nodes-wan-2.7-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
 
 > **Status:** Seedance 3.0 (Seedance 3) API access through [MuAPI](https://muapi.ai/seedance-3) is being prepared and is listed as coming soon. This repo does not document Seedance 3 endpoints, model IDs, pricing or parameters until MuAPI publishes them. Everything else in this repo works today.
